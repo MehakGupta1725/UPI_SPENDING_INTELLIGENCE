@@ -1,0 +1,4 @@
+Rs.250.00 debited fro A/C XX123 via UPI to ZOMATO on 12-01-2026
+Rs.999.00 debited fro A/C XX123 via UPI to NETFLIX on 05-02-2026
+Rs.1200.00 debited fro A/C XX123 via UPI to AMAZON on 28-01-2026
+Rs.15000.00 credited fro A/C XX123 via UPI from EMPLOYER on 31-01-2026
