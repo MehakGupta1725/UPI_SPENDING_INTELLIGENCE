@@ -38,7 +38,7 @@ for row in sms_rows:
         txn_type = "unknown"
 
     #Merchant
-    merchant_match = re.search(r"to ([A-Za-z0-9 &]+) |from ([A-Za-z0-9 &]+)", sms)
+    merchant_match = re.search(r"to ([A-Z0-9 &]+) |from ([A-Z0-9 &]+)", sms)
     merchant = merchant_match.group(1) or merchant_match.group(2) if merchant_match else "UNKNOWN"
 
     # Date
